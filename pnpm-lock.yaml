@@ -13,10 +13,10 @@ dependencies:
     version: 16.4.5
   frog:
     specifier: 0.12.1
-    version: 0.12.1(@types/node@20.12.7)(hono@4.2.6)(typescript@5.4.5)
+    version: 0.12.1(@types/node@20.12.7)(hono@4.10.3)(typescript@5.4.5)
   hono:
-    specifier: ^4.2.6
-    version: 4.2.6
+    specifier: ^4.10.3
+    version: 4.10.3
   viem:
     specifier: ^2.9.25
     version: 2.9.25(typescript@5.4.5)
@@ -510,13 +510,13 @@ packages:
     engines: {node: '>=18.14.1'}
     dev: false
 
-  /@hono/valibot-validator@0.3.0(hono@4.2.6)(valibot@0.31.1):
+  /@hono/valibot-validator@0.3.0(hono@4.10.3)(valibot@0.31.1):
     resolution: {integrity: sha512-EcGJKzLt11SK4K11yKHrhI93ECtKeSHAnnENHw5tCL0ZhyDIx96avc3Ua8/ri4fwVvRPuOzFQ2OBRsVvwZuqeQ==}
     peerDependencies:
       hono: '>=3.9.0'
       valibot: '>=0.31.0 <1'
     dependencies:
-      hono: 4.2.6
+      hono: 4.10.3
       valibot: 0.31.1
     dev: false
 
@@ -1713,7 +1713,7 @@ packages:
     dependencies:
       to-regex-range: 5.0.1
 
-  /frog@0.12.1(@types/node@20.12.7)(hono@4.2.6)(typescript@5.4.5):
+  /frog@0.12.1(@types/node@20.12.7)(hono@4.10.3)(typescript@5.4.5):
     resolution: {integrity: sha512-RiQQRmBIZwTcjarIlrGlOTbRfgmrMwCoCQ3gtAugM+Y3840+y384Ylqc74cXG7EwIQF6TMlfN5HC8/S2WeJI1w==}
     hasBin: true
     peerDependencies:
@@ -1725,7 +1725,7 @@ packages:
     dependencies:
       '@bufbuild/protobuf': 1.8.0
       '@hono/node-server': 1.11.4
-      '@hono/valibot-validator': 0.3.0(hono@4.2.6)(valibot@0.31.1)
+      '@hono/valibot-validator': 0.3.0(hono@4.10.3)(valibot@0.31.1)
       '@noble/curves': 1.4.0
       '@noble/hashes': 1.4.0
       cac: 6.7.14
@@ -1734,8 +1734,8 @@ packages:
       dom-parser: 1.1.5
       fast-glob: 3.3.2
       fs-extra: 11.2.0
-      hono: 4.2.6
-      hono-og: 0.0.27(hono@4.2.6)
+      hono: 4.10.3
+      hono-og: 0.0.27(hono@4.10.3)
       jose: 5.2.4
       lz-string: 1.5.0
       path-browserify: 1.0.1
@@ -1878,19 +1878,19 @@ packages:
     engines: {node: '>=6'}
     dev: false
 
-  /hono-og@0.0.27(hono@4.2.6):
+  /hono-og@0.0.27(hono@4.10.3):
     resolution: {integrity: sha512-FtsUmDCG7xKXD8InxzHcdzX5IIe9MrDPFHih0CUd6Hog0NcDV6tksc1cZ1sAAuftSTedmC4LV6Oi1uK6VXvZgQ==}
     peerDependencies:
       hono: '>=3'
     dependencies:
       '@vercel/og': 0.6.2
-      hono: 4.2.6
+      hono: 4.10.3
       workers-og: 0.0.24
     dev: false
 
-  /hono@4.2.6:
-    resolution: {integrity: sha512-AtbHZJYWsm+uFHLz0C6xltX7hjOV44a55gSEGBfoQOJ00KSxEUOoiIkmd+NXfapNX0j2GCKhqMmYeegBdHRwcQ==}
-    engines: {node: '>=16.0.0'}
+  /hono@4.10.3:
+    resolution: {integrity: sha512-2LOYWUbnhdxdL8MNbNg9XZig6k+cZXm5IjHn2Aviv7honhBMOHb+jxrKIeJRZJRmn+htUCKhaicxwXuUDlchRA==}
+    engines: {node: '>=16.9.0'}
     dev: false
 
   /http-errors@1.4.0:
